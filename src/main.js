@@ -1,8 +1,6 @@
 import { createApp } from 'vue';
 import { createRouter, createWebHistory } from 'vue-router';
 import App from './App.vue';
-
-// 🎯 IMPORT BOOTSTRAP CSS HERE 🎯
 import 'bootstrap/dist/css/bootstrap.css';
 
 import MainTracker from './components/MainTracker.vue';
